@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Неоновий Клікер</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="img/image.png">
+  </head>
+  <body>
+    <h1>★ Неоновий Клікер ★</h1>
+    <div class="stats">
+      Очки: <span id="score">0</span> | Рекорд: <span id="record">0</span>
+    </div>
+    <div class="click-btn" id="clickButton">CLICK</div>
+    <div class="shop">
+      <h2 class="shop-title">
+        🔥 Магазин апгрейдів
+      </h2>
+      <div class="upgrade" id="upgClick">
+        +1 за клік — Ціна: <span id="priceClick">10</span>
+      </div>
+      <div class="upgrade" id="upgAuto">
+        +1 автоклік/сек — Ціна: <span id="priceAuto">100</span>
+      </div>
+      <div class="upgrade" id="upgBoost">
+        +3 очки/сек — Ціна: <span id="priceBoost">250</span>
+      </div>
+    </div>
+    <div class="bottom-ui">
+      🎵 Музика:
+      <button class="toggle-btn" id="musicBtn">ON</button>
+    </div>
+    <audio id="clickSound" src="audio/click.mp3"></audio>
+    <audio id="bgMusic" src="audio/music-background.mp3" loop></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
